@@ -1,6 +1,6 @@
 {
   "name": "@insightfulio/ng2-tooltip-directive",
-  "version": "19.0.0",
+  "version": "21.0.0",
   "description": "Tooltip for Angular",
   "repository": {
     "type": "git",
@@ -27,8 +27,8 @@
     "url": "https://github.com/slavenmikulic/ng2-tooltip-directive/issues"
   },
   "peerDependencies": {
-    "@angular/common": "^19.0.0",
-    "@angular/core": "^19.0.0"
+    "@angular/common": "^21.0.0",
+    "@angular/core": "^21.0.0"
   },
   "dependencies": {
     "tslib": "^2.6.2"
